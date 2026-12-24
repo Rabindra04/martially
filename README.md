@@ -25,7 +25,7 @@ Whether you’re a beginner looking to start your journey or an experienced mart
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/martially.git
+git clone https://github.com/Rabindra04/martially.git
 
 # Navigate to project folder
 cd martially
