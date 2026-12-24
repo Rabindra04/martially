@@ -36,5 +36,9 @@ npm install
 # Start development server
 npm run dev
 
-## Contributors
-- Rabindra Mohan Sahoo ([@Rabindra04](https://github.com/Rabindra04))
+```
+
+## 👥 Contributors
+
+- [Tanishq Pratap](https://github.com/Tanishqontop) 
+- [Rabindra Mohan Sahoo](https://github.com/Rabindra04) 
